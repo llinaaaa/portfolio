@@ -1,0 +1,465 @@
+@charset "utf-8";
+
+body {
+    overflow-x: hidden;
+    
+    background-color: #8B8866;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center; /* выравнивание по вертикали */
+    padding: 10px;
+    /* background-color: #f1f1f1; */
+    height: 75px;
+}
+  
+ header nav ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+  }
+  
+  header nav ul li {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+  }
+
+
+  .text {
+    color:#E4DFCB;
+    font-family: MADE Bon Voyage;
+    font-size: 27px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -13px;
+    
+  }
+
+  .textt {
+    color:#E4DFCB;
+    font-family: MADE Bon Voyage;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -10px;
+    
+  }
+
+  .text a {
+    text-decoration: none;
+  }
+  
+  .text a {
+    color:#E4DFCB;
+    transition: color 0.6s;
+  }
+  
+  .text:hover a {
+    color: black; 
+    opacity: 50%;
+  }
+
+  .textt a {
+    text-decoration: none;
+  }
+  
+  .textt a {
+    color:#E4DFCB;
+    transition: color 0.6s;
+  }
+  
+  .textt:hover a {
+    color: black; 
+    opacity: 50%;
+  }
+
+  .line {
+    border: 0.5px solid #E4DFCB;
+    margin: -10px;
+    flex-shrink: 0;
+    opacity: 60%;
+  }
+
+.onetitle {
+    position: absolute;
+    top: 20%; 
+    left: 3%; 
+    right: 0; 
+    text-align: center; 
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    transform: translateY(-50%); 
+    font-family: Montserrat;
+}
+
+.onep {
+  position: absolute;
+  top: 40%; 
+  left: 0; 
+  right: 0; 
+  margin-left: 300px;
+}
+
+.onet {
+  position: absolute;
+  top: 64%; 
+  left: 0; 
+  right: 0; 
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  color: rgba(228, 223, 203, 0.70);
+  transform: translateY(-50%); 
+  font-family: Montserrat;
+  margin-left: 360px;
+}
+
+
+.twop {
+  position: absolute;
+  top: 40%; 
+  left: 0; 
+  right: 0; 
+  margin-left: 830px;
+}
+
+.twot {
+  position: absolute;
+  top: 64%; 
+  left: 0; 
+  right: 0; 
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  color: rgba(228, 223, 203, 0.70);
+  transform: translateY(-50%); 
+  font-family: Montserrat;
+  margin-left: 863px;
+}
+
+
+.threep {
+  position: absolute;
+  top: 40%; 
+  left: 0; 
+  right: 0; 
+  margin-left: 1400px;
+}
+
+.threet {
+  position: absolute;
+  top: 64%; 
+  left: 0; 
+  right: 0; 
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  color: rgba(228, 223, 203, 0.70);
+  transform: translateY(-50%); 
+  font-family: Montserrat;
+  margin-left: 1450px;
+}
+
+.fourp {
+  position: absolute;
+  top: 82%; 
+  left: 0; 
+  right: 0; 
+  margin-left: 300px;
+}
+
+.fourt {
+  position: absolute;
+  top: 106%; 
+  left: 0; 
+  right: 0; 
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  color: rgba(228, 223, 203, 0.70);
+  transform: translateY(-50%); 
+  font-family: Montserrat;
+  margin-left: 332px;
+}
+
+.fivep {
+  position: absolute;
+  top: 82%; 
+  left: 0; 
+  right: 0; 
+  margin-left: 830px;
+}
+
+.fivet {
+  position: absolute;
+  top: 106%; 
+  left: 0; 
+  right: 0; 
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  color: rgba(228, 223, 203, 0.70);
+  transform: translateY(-50%); 
+  font-family: Montserrat;
+  margin-left: 890px;
+}
+
+.sixp {
+  position: absolute;
+  top: 82%; 
+  left: 0; 
+  right: 0; 
+  margin-left: 1400px;
+}
+
+.sixt {
+  position: absolute;
+  top: 106%; 
+  left: 0; 
+  right: 0; 
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  color: rgba(228, 223, 203, 0.70);
+  transform: translateY(-50%); 
+  font-family: Montserrat;
+  margin-left: 1470px;
+}
+
+.sevenp {
+  position: absolute;
+  top: 124%; 
+  left: 0; 
+  right: 0; 
+  margin-left: 300px;
+}
+
+.sevent {
+  position: absolute;
+  top: 148%; 
+  left: 0; 
+  right: 0; 
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  color: rgba(228, 223, 203, 0.70);
+  transform: translateY(-50%); 
+  font-family: Montserrat;
+  margin-left: 370px;
+}
+
+
+.eightp {
+  position: absolute;
+  top: 124%; 
+  left: 0; 
+  right: 0; 
+  margin-left: 830px;
+}
+
+.eightt {
+  position: absolute;
+  top: 148%; 
+  left: 0; 
+  right: 0; 
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  color: rgba(228, 223, 203, 0.70);
+  transform: translateY(-50%); 
+  font-family: Montserrat;
+  margin-left: 860px;
+}
+
+.onet a {
+  text-decoration: none;
+}
+
+.onet a {
+  color:#E4DFCB;
+  transition: color 0.3s;
+}
+
+.onet:hover a {
+  color: black; 
+  opacity: 50%;
+}
+
+.twot a {
+  text-decoration: none;
+}
+
+.twot a {
+  color:#E4DFCB;
+  transition: color 0.3s;
+}
+
+.twot:hover a {
+  color: black; 
+  opacity: 50%;
+}
+
+.threet a {
+  text-decoration: none;
+}
+
+.threet a {
+  color:#E4DFCB;
+  transition: color 0.3s;
+}
+
+.threet:hover a {
+  color: black; 
+  opacity: 50%;
+}
+
+.fourt a {
+  text-decoration: none;
+}
+
+.fourt a {
+  color:#E4DFCB;
+  transition: color 0.3s;
+}
+
+.fourt:hover a {
+  color: black; 
+  opacity: 50%;
+}
+
+.fivet a {
+  text-decoration: none;
+}
+
+.fivet a {
+  color:#E4DFCB;
+  transition: color 0.3s;
+}
+
+.fivet:hover a {
+  color: black; 
+  opacity: 50%;
+}
+
+.sixt a {
+  text-decoration: none;
+}
+
+.sixt a {
+  color:#E4DFCB;
+  transition: color 0.3s;
+}
+
+.sixt:hover a {
+  color: black; 
+  opacity: 50%;
+}
+
+.sevent a {
+  text-decoration: none;
+}
+
+.sevent a {
+  color:#E4DFCB;
+  transition: color 0.3s;
+}
+
+.sevent:hover a {
+  color: black; 
+  opacity: 50%;
+}
+
+.eightt a {
+  text-decoration: none;
+}
+
+.eightt a {
+  color:#E4DFCB;
+  transition: color 0.3s;
+}
+
+.eightt:hover a {
+  color: black; 
+  opacity: 50%;
+}
+
+.vector {
+  margin-top: 1500px;
+}
+
+.footer {
+  display: grid;
+  place-items: center;
+  width: 1860px;
+  height: 150px;
+  margin-top: 50px;
+
+  color: #FFFCFC;
+  text-align: center;
+  padding-top: 30px;
+  line-height: 20px; /* между строками */
+}
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  grid-template-rows: repeat(3, auto);
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+#contacts {
+  margin-top: -10px;
+  text-align: center;
+  color: #FFF;
+  font-family: Montserrat;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+#name {
+  color: #FFF;
+  font-family: Montserrat;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+}
+
+#tg {
+  margin-top: 30px;
+  color: #FFF;
+  font-family: Montserrat;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+}
+
+#designer {
+  margin-top: 30px;
+  color: rgba(255, 255, 255, 0.50);
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+}
+
+
+

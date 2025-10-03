@@ -1,0 +1,818 @@
+@charset "utf-8";
+
+body {
+    overflow-x: hidden;
+    
+    background-color: #8B8866;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center; /* выравнивание по вертикали */
+    padding: 10px;
+    /* background-color: #f1f1f1; */
+    height: 75px;
+}
+  
+ header nav ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+  }
+  
+  header nav ul li {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+  }
+
+
+  .text {
+    color:#E4DFCB;
+    font-family: MADE Bon Voyage;
+    font-size: 27px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -13px;
+    
+  }
+
+  .textt {
+    color:#E4DFCB;
+    font-family: MADE Bon Voyage;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -10px;
+    
+  }
+
+  .textt a {
+    text-decoration: none;
+  }
+  
+  .textt a {
+    color:#E4DFCB;
+    transition: color 0.6s;
+  }
+  
+  .textt:hover a {
+    color: black; 
+    opacity: 50%;
+  }
+
+  .line {
+    border: 0.5px solid #E4DFCB;
+    margin: -10px;
+    flex-shrink: 0;
+    opacity: 60%;
+  }
+
+  .FI {
+    color: #E4DFCB;
+    font-family: Noto Serif;
+    font-size: 78px;
+    font-style: normal;
+    font-weight: 100;
+    padding: 120px;
+    line-height: normal;
+    text-align: center;
+    position: relative;
+}
+
+.FI::before,
+.FI::after {
+    content: "";
+    position: absolute;
+    top: 52%;
+    width: 34%;
+    height: 2px;
+    background-color: #E4DFCB;
+    opacity: 40%;
+}
+
+.FI::before {
+    left: 0;
+}
+
+.FI::after {
+    right: 0;
+}
+
+.bio {
+    color: rgba(228, 223, 203, 0.70);
+    text-align: center;
+    font-family: Montserrat;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 80%; 
+    margin-top: -170px;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+}
+
+.photos {
+    width: 1920px;
+    height: auto;
+    margin-top: 50px;
+   
+}
+
+.bio2 {
+    position: relative;
+    top: 15%; 
+    left: 0; 
+    right: 0; 
+    text-align: center; 
+    font-size: 20px;
+    font-family: Montserrat;
+    font-style: normal;
+    font-weight: 400;
+    color: #513F00;
+    transform: translateY(-50%); 
+    margin-left: 490px;
+    top: 45px;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 438px;
+    height: 87px;
+    border-radius: 40px;
+    border: 2px solid rgba(228, 223, 203, 0.70);
+    padding-left: 20px;
+    text-align: center;
+    font-family: Montserrat;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    background-color: #8B8866;
+    color: rgba(228, 223, 203, 0.70);
+    transition: background-color 0.5s, color 0.5s;
+    margin: 0 auto; 
+    margin-top: 40px;
+  }
+  
+  .btn:hover {
+    color: #E4DFCB;
+    background-color: #C6B499;
+    opacity: 80%;
+    border: 2px solid #C6B499;
+  }
+
+.polukrug {
+    margin-top: 150px;
+    height: auto;
+    margin-left: -10px;
+}
+
+.about {
+    position: relative;
+    display: inline-block;
+}
+
+.obomne {
+    position: absolute;
+    top: 20%; 
+    left: 0; 
+    right: 0; 
+    text-align: center; 
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    transform: translateY(-50%); 
+    opacity: 60%;
+    font-family: Montserrat;
+    margin-left: -100px;
+}
+
+.photostwo {
+    position: absolute;
+    top: 20%; 
+    left: 0; 
+    right: 0; 
+    margin-top: 200px;
+    margin-left: 230px;
+    width: 35%;
+    height: auto;
+}
+
+.one {
+    position: absolute;
+    top: 40%; 
+    left: 0; 
+    right: 0; 
+    text-align: left; 
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    transform: translateY(-50%); 
+    font-family: Montserrat;
+    margin-left: 700px;
+}
+
+.two {
+    position: absolute;
+    top: 56%; 
+    left: 0; 
+    right: 0; 
+    text-align: left; 
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    transform: translateY(-50%); 
+    font-family: Montserrat;
+    margin-left: 930px;
+}
+
+.three {
+    position: absolute;
+    top: 66%; 
+    left: 0; 
+    right: 0; 
+    text-align: left; 
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    transform: translateY(-50%); 
+    font-family: Montserrat;
+    margin-left: 930px;
+}
+
+.lines {
+    margin-top: 250px;
+    width: 100%;
+    height: auto;
+}
+
+.navikandtalant {
+    position: relative;
+    display: inline-block;
+}
+
+.maintalant {
+    position: absolute;
+    top: 5%; 
+    left: 0; 
+    right: 0; 
+    text-align: center; 
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    transform: translateY(-50%); 
+    opacity: 80%;
+    font-family: Montserrat;
+}
+
+.onep {
+    position: absolute;
+    top: 22%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 690px;
+}
+
+.onew {
+    position: absolute;
+    top: 22%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 800px;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    font-family: Montserrat;
+}
+
+.onet {
+    position: absolute;
+    top: 29%; 
+    left: 0; 
+    right: 0; 
+    text-align: left; 
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    transform: translateY(-50%); 
+    font-family: Montserrat;
+    margin-left: 690px;
+}
+
+.twop {
+    position: absolute;
+    top: 40%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 480px;
+}
+
+.twow {
+    position: absolute;
+    top: 40%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 590px;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    font-family: Montserrat;
+}
+
+.twot {
+    position: absolute;
+    top: 47%; 
+    left: 0; 
+    right: 0; 
+    text-align: left; 
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    transform: translateY(-50%); 
+    font-family: Montserrat;
+    margin-left: 480px;
+}
+
+.threep {
+    position: absolute;
+    top: 53%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 270px;
+}
+
+.threew {
+    position: absolute;
+    top: 53%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 380px;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    font-family: Montserrat;
+}
+
+.threet {
+    position: absolute;
+    top: 60%; 
+    left: 0; 
+    right: 0; 
+    text-align: left; 
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    transform: translateY(-50%); 
+    font-family: Montserrat;
+    margin-left: 270px;
+}
+
+.fourp {
+    position: absolute;
+    top: 77%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 690px;
+}
+
+.fourw {
+    position: absolute;
+    top: 77%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 800px;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    font-family: Montserrat;
+}
+
+.fourt {
+    position: absolute;
+    top: 85%; 
+    left: 0; 
+    right: 0; 
+    text-align: left; 
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    transform: translateY(-50%); 
+    font-family: Montserrat;
+    margin-left: 690px;
+}
+
+.obomnet {
+    position: absolute;
+    top: 17%; 
+    left: 0; 
+    right: 0; 
+    text-align: center; 
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    transform: translateY(-50%); 
+    opacity: 60%;
+    font-family: Montserrat;
+    margin-left: -100px;
+}
+
+.progst {
+    position: absolute;
+    top: 27%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    color: #8B8866;
+    font-family: Montserrat;
+}
+
+.ai {
+    position: absolute;
+    top: 37%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+    font-size: 21px;
+    font-style: normal;
+    font-weight: 400;
+    color: #000;
+    font-family: Montserrat;
+}
+
+.aip {
+    position: absolute;
+    top: 43%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+}
+
+.ph {
+    position: absolute;
+    top: 37%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 650px;
+    font-size: 21px;
+    font-style: normal;
+    font-weight: 400;
+    color: #000;
+    font-family: Montserrat;
+}
+
+.php {
+    position: absolute;
+    top: 43%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 650px;
+}
+
+.fig {
+    position: absolute;
+    top: 47%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+    font-size: 21px;
+    font-style: normal;
+    font-weight: 400;
+    color: #000;
+    font-family: Montserrat;
+}
+
+.figp {
+    position: absolute;
+    top: 53%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+}
+
+.indd {
+    position: absolute;
+    top: 47%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 650px;
+    font-size: 21px;
+    font-style: normal;
+    font-weight: 400;
+    color: #000;
+    font-family: Montserrat;
+}
+
+.inddp {
+    position: absolute;
+    top: 53%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 650px;
+}
+
+.an {
+    position: absolute;
+    top: 57%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+    font-size: 21px;
+    font-style: normal;
+    font-weight: 400;
+    color: #000;
+    font-family: Montserrat;
+}
+
+.anp {
+    position: absolute;
+    top: 63%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+}
+
+.ae {
+    position: absolute;
+    top: 57%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 650px;
+    font-size: 21px;
+    font-style: normal;
+    font-weight: 400;
+    color: #000;
+    font-family: Montserrat;
+}
+
+.aep {
+    position: absolute;
+    top: 63%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 650px;
+}
+
+.py {
+    position: absolute;
+    top: 67%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+    font-size: 21px;
+    font-style: normal;
+    font-weight: 400;
+    color: #000;
+    font-family: Montserrat;
+}
+
+.pyp {
+    position: absolute;
+    top: 73%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+}
+
+.pa {
+    position: absolute;
+    top: 67%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 650px;
+    font-size: 21px;
+    font-style: normal;
+    font-weight: 400;
+    color: #000;
+    font-family: Montserrat;
+}
+
+.pap {
+    position: absolute;
+    top: 73%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 650px;
+}
+
+.school {
+    position: absolute;
+    top: 27%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 1200px;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    color: #8B8866;
+    font-family: Montserrat;
+}
+
+.school::after {
+    content: "";
+    position: absolute;
+    top: 49%;
+    width: 82%;
+    height: 2px;
+    background-color: black;
+    opacity: 30%;
+}
+
+.school::after {
+    right: 0;
+}
+
+.schoolt {
+    position: absolute;
+    top: 32%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 1200px;
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    font-family: Montserrat;
+}
+
+.work {
+    position: absolute;
+    top: 47%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 1200px;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    color: #8B8866;
+    font-family: Montserrat;
+}
+
+.work::after {
+    content: "";
+    position: absolute;
+    top: 44%;
+    width: 82%;
+    height: 2px;
+    background-color: black;
+    opacity: 30%;
+}
+
+.work::after {
+    right: 0;
+}
+
+.workt {
+    position: absolute;
+    top: 52%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 1200px;
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    font-family: Montserrat;
+}
+
+.course {
+    position: absolute;
+    top: 67%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 1200px;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    color: #8B8866;
+    font-family: Montserrat;
+}
+
+.course::after {
+    content: "";
+    position: absolute;
+    top: 57%;
+    width: 82%;
+    height: 2px;
+    background-color: black;
+    opacity: 30%;
+}
+
+.course::after {
+    right: 0;
+}
+
+.courset {
+    position: absolute;
+    top: 72%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 1200px;
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    font-family: Montserrat;
+}
+
+.waal {
+    position: absolute;
+    top: 78%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 300px;
+}
+
+
+.footer {
+    display: grid;
+    place-items: center;
+    width: 1860px;
+    height: 150px;
+    margin-top: 60px;
+
+    color: #FFFCFC;
+    text-align: center;
+    padding-top: 30px;
+    line-height: 20px; /* между строками */
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, auto);
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+#contacts {
+    margin-top: -10px;
+    text-align: center;
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+#name {
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+}
+
+#tg {
+    margin-top: 30px;
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+}
+
+#designer {
+    margin-top: 30px;
+    color: rgba(255, 255, 255, 0.50);
+    text-align: center;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+}
+

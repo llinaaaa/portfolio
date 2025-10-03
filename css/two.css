@@ -1,0 +1,280 @@
+
+@charset "utf-8";
+#dom_overlay_container{
+  display: block;
+}
+body {
+    overflow-x: hidden;
+    
+    background-color: #8B8866;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center; /* выравнивание по вертикали */
+    padding: 10px;
+    /* background-color: #f1f1f1; */
+    height: 75px;
+}
+  
+ header nav ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+  }
+  
+  header nav ul li {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+  }
+
+
+  .text {
+    color:#E4DFCB;
+    font-family: MADE Bon Voyage;
+    font-size: 27px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -13px;
+    
+  }
+
+  .textt {
+    color:#E4DFCB;
+    font-family: MADE Bon Voyage;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -10px;
+    
+  }
+
+  .text a {
+    text-decoration: none;
+  }
+  
+  .text a {
+    color:#E4DFCB;
+    transition: color 0.6s;
+  }
+  
+  .text:hover a {
+    color: black; 
+    opacity: 50%;
+  }
+
+  .textt a {
+    text-decoration: none;
+  }
+  
+  .textt a {
+    color:#E4DFCB;
+    transition: color 0.6s;
+  }
+  
+  .textt:hover a {
+    color: black; 
+    opacity: 50%;
+  }
+
+  .line {
+    border: 0.5px solid #E4DFCB;
+    margin: -10px;
+    flex-shrink: 0;
+    opacity: 60%;
+  }
+
+  .one {
+    border-width: 0px;
+    width: 1280px;
+    height: 720px;
+    margin-left: 300px;
+  }
+
+.onep {
+  left: 48%;
+  position: relative;
+  margin-top: 100px;
+}
+
+.flex {
+  display: flex;
+}
+
+.onetitle {
+    text-align: center; 
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    color: rgba(228, 223, 203, 0.70);
+    transform: translateY(-50%); 
+    font-family: Montserrat;
+}
+
+.right {
+    position: absolute;
+    top: 80%; 
+    left: 0; 
+    right: 0; 
+    margin-left: 1670px;
+}
+
+.left {
+  position: absolute;
+  top: 80%; 
+  left: 0; 
+  right: 0; 
+  margin-left: 150px;
+}
+
+.about {
+    position: relative;
+    display: inline-block;
+}
+
+.fon {
+    margin-top: 130px;
+    height: auto;
+    margin-left: -10px;
+}
+
+.opisanie {
+    position: absolute;
+    top: 42%; 
+    left: 0; 
+    right: 0; 
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    transform: translateY(-50%); 
+    opacity: 90%;
+    font-family: Montserrat;
+    margin-left: 250px;
+}
+
+.opisaniefull {
+    position: absolute;
+    top: 63%; 
+    left: 0; 
+    right: 0; 
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    transform: translateY(-50%); 
+    opacity: 100%;
+    font-family: Montserrat;
+    margin-left: 250px;
+}
+
+.idea {
+    position: absolute;
+    top: 42%; 
+    left: 0; 
+    right: 0; 
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    transform: translateY(-50%); 
+    opacity: 90%;
+    font-family: Montserrat;
+    margin-left: 1150px;
+}
+
+.ideafull {
+    position: absolute;
+    top: 63%; 
+    left: 0; 
+    right: 0; 
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    transform: translateY(-50%); 
+    opacity: 100%;
+    font-family: Montserrat;
+    margin-left: 1150px;
+}
+
+.footer {
+    display: grid;
+    place-items: center;
+    width: 1860px;
+    height: 150px;
+    margin-top: 60px;
+
+    color: #FFFCFC;
+    text-align: center;
+    padding-top: 30px;
+    line-height: 20px; /* между строками */
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, auto);
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+#contacts {
+    margin-top: -10px;
+    text-align: center;
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+#name {
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+}
+
+#tg {
+    margin-top: 30px;
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+}
+
+#designer {
+    margin-top: 30px;
+    color: rgba(255, 255, 255, 0.50);
+    text-align: center;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+}
+
+#canvas {
+  width: 1280px;
+  height: 720px;
+}
+
+#animation_container{
+  width: 1280px;
+  height: 720px;
+}
